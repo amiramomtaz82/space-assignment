@@ -36,7 +36,7 @@ class _HomeState extends State<Home> {
             children: [
               Image.asset(
                 ImagePath.rectangle,
-                height: 274,
+                height: 273,
                 width: double.infinity,
                 fit: BoxFit.cover,
               ),
